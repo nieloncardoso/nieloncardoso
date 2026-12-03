@@ -1,18 +1,19 @@
-## Boas vindas ao meu perfil💫
-![image](https://github.com/nieloncardoso/nieloncardoso/assets/168858197/1e6b915e-8a68-417d-a72f-d54c478ab22b)
+# Olá, eu sou o Nielon
 
- Meu nome é Nielon Cardoso dos Reis, sou iniciante na área de tecnologia.
+Estudante de Sistemas de Informação na UFLA (3º período), em busca de
+estágio em desenvolvimento back-end (Java).
 
-🎓 cursado Hardware e robotica na microcamp.
+## O que estou estudando
 
+- Java, Spring Boot e Spring Data JPA
+- Estruturas de dados em C++
+- SQL e MySQL
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=nieloncardoso&show_icons=true&theme=transparent)
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nieloncardoso&amp;layout=compact&amp;langs_count=7&amp;theme=dracula" style="max-width: 100%;" height="120em">
+## Projetos
 
-<div> 
+- [iniciando-o-springboot](https://github.com/nieloncardoso/iniciando-o-springboot) — API REST de e-commerce com Java 17, Spring Boot 3.3.5 e Spring Data JPA
+- [Zepernet-Quest](https://github.com/nieloncardoso/Zepernet-Quest) — jogo 2D de plataforma em Godot 4.7 e GDScript, com física de pulo e recorde salvo em JSON
 
-  
-  <a href = "mailto:nieloncardosodosreis7@gmail.com.br"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- 
-  
-</div>
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/nielon-cardoso-reis) | [Lattes](https://lattes.cnpq.br/9126816861881722) | [E-mail](mailto:nieloncardosodosreis7@gmail.com)
